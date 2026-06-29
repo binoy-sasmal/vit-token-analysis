@@ -1,0 +1,10 @@
+torch
+torchvision
+timm
+numpy
+matplotlib
+h5py
+Pillow
+tqdm
+scikit-learn
+openpyxl
